@@ -10,4 +10,6 @@
  ...
  For my Server under Proxmox :  https://lemmy.cyber-neurones.org/topic/5/mon-serveur-proxmox-balkany/9 .
 
+ For contact : use **Mastodon** : https://pouet.chapril.org/@Cyberneurones . I'm not on Twitter / X / BluSky / Instagram / ...
+
 Fréd'ô .
